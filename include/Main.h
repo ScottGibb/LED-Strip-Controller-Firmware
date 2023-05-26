@@ -8,25 +8,28 @@
  * @copyright Copyright (c) 2022
  *
  */
-#ifndef __MAIN_H__
-#define __MAIN_H__
+#ifndef MAIN_H
+#define MAIN_H
+
+// System Includes
+#include "ColourDriver.h"
+#include "FadeDriver.h"
+#include "HueDriver.h"
+#include "LEDDriver.h"
+
+// Library Includes
+#include <vector>
+
 /**
  * @brief Select the MCU Used in the Design
  *
  */
 #define MCU_CHOICE 0
 
-// Library Includes
-#include <vector>
-// System Includes
-#include "LEDDriver.h"
-#include "HueDriver.h"
-#include "ColourDriver.h"
-#include "FadeDriver.h"
 
 // External variables
 extern std::vector<LEDDriver *> leds;
 extern std::vector<RGBColourDriver *> stripDrivers;
 extern std::vector<FadeDriver *> fadeDrivers;
 extern std::vector<HueDriver *> hueDrivers;
-#endif //__MAIN_H__
+#endif//MAIN_H
