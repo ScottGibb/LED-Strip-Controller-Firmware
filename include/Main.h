@@ -26,10 +26,9 @@
  */
 #define MCU_CHOICE 0
 
-
 // External variables
 extern std::vector<LEDDriver *> leds;
 extern std::vector<RGBColourDriver *> stripDrivers;
 extern std::vector<FadeDriver *> fadeDrivers;
 extern std::vector<HueDriver *> hueDrivers;
-#endif//MAIN_H
+#endif // MAIN_H

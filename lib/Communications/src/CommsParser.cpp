@@ -51,7 +51,6 @@ CommsParser::CommsParser(std::vector<ICommunicator *> comms, const uint32_t ledT
 
 CommsParser::~CommsParser()
 {
-
 }
 
 /**
