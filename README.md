@@ -3,7 +3,7 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![Static Analysis](https://github.com/ScottGibb/LED-Strip-Controller-Firmware/actions/workflows/Static%20Analysis.yaml/badge.svg)](https://github.com/ScottGibb/LED-Strip-Controller-Firmware/actions/workflows/Static%20Analysis.yaml) [![PlatformIO Build](https://github.com/ScottGibb/LED-Strip-Controller-Firmware/actions/workflows/Build.yaml/badge.svg?branch=main)](https://github.com/ScottGibb/LED-Strip-Controller-Firmware/actions/workflows/Build.yaml)
 
 <center>
-<img src="docs/Languages-And-Tools.png">
+<img alt="Languages and tools" src="docs/Languages-And-Tools.png">
 </center>
 
 ## Summary
@@ -54,13 +54,13 @@ This Project uses the PlatformIO Build system and as such adheres to their build
 The firmware is designed to utilize modern C++ principles and be fully object orientated. This was done to allow me to utilize the full power of the C++ language and also allow me to learn new features regarding the language. The class diagram for the firmware is shown below:
 
 <center>
-<img src = "docs/Diagrams-Firmware Class Diagram.png">
+<img alt="Firmware class diagram" src = "docs/Diagrams-Firmware Class Diagram.png">
 </center>
 
 The firmware is split into multiple layers which follow this layer convention:
 
 <center>
-<img src = "docs/Diagrams-Firmware Abstraction Layers.png">
+<img alt="Firmware abstraction layers" src = "docs/Diagrams-Firmware Abstraction Layers.png">
 </center>
 
 The idea behind this is that the Arduino layer is abstracted away from the rest of the firmware. This allows the firmware logic to be used across multiple platforms and prevents it from being tied into the Arduino framework.
@@ -70,7 +70,7 @@ The idea behind this is that the Arduino layer is abstracted away from the rest 
 The system does require some onboard memory to utilize the User Mode system. This allows the user to create custom colour waveforms and thus create custom effects. The memory map for the STM32F103C8T6 microcontroller is shown below:
 
 <center>
-<img src = "docs/Memory Map.png">
+<img alt="Memory map" src = "docs/Memory Map.png">
 </center>
 
 ## Building the Project

@@ -18,7 +18,6 @@
 #define MCU_CHOICE 0
 
 // Library Includes
-using namespace std;
 #include <vector>
 // System Includes
 #include "LEDDriver.h"
@@ -27,8 +26,8 @@ using namespace std;
 #include "FadeDriver.h"
 
 // External variables
-extern vector<LEDDriver *> leds;
-extern vector<RGBColourDriver *> stripDrivers;
-extern vector<FadeDriver *> fadeDrivers;
-extern vector<HueDriver *> hueDrivers;
+extern std::vector<LEDDriver *> leds;
+extern std::vector<RGBColourDriver *> stripDrivers;
+extern std::vector<FadeDriver *> fadeDrivers;
+extern std::vector<HueDriver *> hueDrivers;
 #endif //__MAIN_H__

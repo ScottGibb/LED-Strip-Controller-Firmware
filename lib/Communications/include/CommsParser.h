@@ -33,7 +33,7 @@ public:
      * @param ledTxRate //the rate in ms in which led update messages will be sent
      * @param pwrTxRate //the rate in ms in which pwr update messages will be sent
      */
-    CommsParser(vector<ICommunicator *> comms, uint32_t ledTxRate, uint32_t pwrTxRate);
+    CommsParser(std::vector<ICommunicator *> comms, uint32_t ledTxRate, uint32_t pwrTxRate);
     /**
      * @brief Destroy the Comms Parser object
      *
@@ -46,7 +46,7 @@ public:
     void loop(void);
 
 private:
-    vector<ICommunicator *> comms;
+    std::vector<ICommunicator *> comms;
     // Serial Comms Buffers
     uint8_t rxBuff[controlCommsPacketLength] = {0};
     uint8_t rxLen = 0;
