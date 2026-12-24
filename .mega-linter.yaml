@@ -9,3 +9,6 @@ ENABLE_LINTERS:
 VALIDATE_ALL_CODEBASE: true
 SHOW_ELAPSED_TIME: true
 OUTPUT_DETAIL: detailed
+
+# The firmware uses .h for C++ headers.
+CPP_CPPCHECK_ARGUMENTS: --language=c++
