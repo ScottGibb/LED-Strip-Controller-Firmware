@@ -12,11 +12,18 @@ As for the classes used in the design, the class diagram for the system is shown
 
 ![Class Diagram](../docs/Diagrams-Firmware%20Class%20Diagram.png)
 
-There are many different types of classes in this design, which use structs as their configuration variables. Due to the complexity of the design, not all variables and methods are shown in the UML diagram. As well as this due to the nature of C++ code, not every file is a class. Files with methods that are not object orientated are highlighted in this diagram using a thick border. Examples of this are Firmware and CommsParser.
+There are many different types of classes in this design, which use structs as their configuration variables.
+Due to the complexity of the design, not all variables and methods are shown in the UML diagram. As well as
+this due to the nature of C++ code, not every file is a class. Files with methods that are not object
+orientated are highlighted in this diagram using a thick border. Examples of this are Firmware and
+CommsParser.
 
 ### ButtonsDriver
 
-The ButtonsDriver class is responsible for running a software timed button system. This class constantly polls the pins fed into the object and will call the corresponding assigned function when a debounced button press happens. This was chosen over a interrupt based system, due to the ability of being able to place this object on any system regardless of wether the system had available interrupts.
+The ButtonsDriver class is responsible for running a software timed button system. This class constantly polls
+the pins fed into the object and will call the corresponding assigned function when a debounced button press
+happens. This was chosen over a interrupt based system, due to the ability of being able to place this object
+on any system regardless of wether the system had available interrupts.
 
 ### Button Handler
 
@@ -36,7 +43,10 @@ The first driver for this was the ColourDriver class which is a very simple clas
 
 #### FadeDriver
 
-As for the Fade Driver, this is a special class which uses the colourDriver currently and a predefined method to create different patterns such as square, triangle and sine waves. This is all done inside the driver class. To add more to this simply add a new private method for the pattern and call it with the loop inside the class. Again these methods are designed to be polling and non-blocking methods
+As for the Fade Driver, this is a special class which uses the colourDriver currently and a predefined method
+to create different patterns such as square, triangle and sine waves. This is all done inside the driver
+class. To add more to this simply add a new private method for the pattern and call it with the loop inside
+the class. Again these methods are designed to be polling and non-blocking methods
 
 #### HueDriver
 
