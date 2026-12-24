@@ -11,7 +11,6 @@
  */
 #include "CommsParser.h"
 
-using namespace std;
 // Library Includes
 #include <Arduino.h>
 #include <vector>
@@ -29,7 +28,7 @@ using namespace std;
  * @brief Sets up the Communication channel
  *
  */
-CommsParser::CommsParser(vector<ICommunicator *> comms, uint32_t ledTxRate, uint32_t pwrTxRate)
+CommsParser::CommsParser(std::vector<ICommunicator *> comms, uint32_t ledTxRate, uint32_t pwrTxRate)
     : LED_TX_UPDATE_PERIOD(ledTxRate), PWR_TX_UPDATE_PERIOD(pwrTxRate)
 {
   this->comms = comms;

@@ -34,10 +34,10 @@ static void setupMemory(void);
 static void setupLED(uint32_t redPin, uint32_t greenPin, uint32_t bluePin);
 
 // Global Variables
-vector<LEDDriver *> leds;
-vector<RGBColourDriver *> stripDrivers;
-vector<FadeDriver *> fadeDrivers;
-vector<HueDriver *> hueDrivers;
+std::vector<LEDDriver *> leds;
+std::vector<RGBColourDriver *> stripDrivers;
+std::vector<FadeDriver *> fadeDrivers;
+std::vector<HueDriver *> hueDrivers;
 
 ButtonsDriver *buttonsDriver;
 
@@ -61,7 +61,7 @@ void setup(void)
   setupDrivers();
 
   // Setup Comms
-  vector<ICommunicator *> comms;
+  std::vector<ICommunicator *> comms;
   comms.push_back(new SerialCommunicator(115200));
   commsParser = new CommsParser(comms, 500, 1000);
 }
