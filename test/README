@@ -3,6 +3,11 @@
 
 This directory is intended for PlatformIO Test Runner and project tests.
 
+With GCC and G++ on your PATH, select the native environment's Test task in
+PlatformIO IDE or run `pio test -e native` from the project root. The hue test
+records PWM writes in memory, so no board is needed. The default firmware
+build still targets genericSTM32F103C8.
+
 Unit Testing is a software testing method by which individual units of
 source code, sets of one or more MCU program modules together with associated
 control data, usage procedures, and operating procedures, are tested to
